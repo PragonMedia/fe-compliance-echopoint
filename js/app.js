@@ -559,18 +559,12 @@ $("#get-started-btn").on("click", function () {
   navigateToPage("html2.html", url);
 });
 
-// html2: U.S. Citizen → html3 (qualified)
+// html2: U.S. Citizen → html3 (YES and NO both use qualified path)
 $("button.form-step-btn[data-form-step='2']").on("click", function () {
-  var buttonValue = $(this).attr("data-form-value");
   var newUrl = buildUrlWithCurrentParams();
 
   newUrl.searchParams.delete("qualified");
-
-  if (buttonValue === "Yes") {
-    newUrl.searchParams.set("qualified", "yes");
-  } else if (buttonValue === "No") {
-    newUrl.searchParams.set("qualified", "no");
-  }
+  newUrl.searchParams.set("qualified", "yes");
 
   navigateToPage("html3.html", newUrl);
 });
