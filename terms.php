@@ -49,7 +49,8 @@
 
     <p>
         These Terms and Conditions (&ldquo;Terms&rdquo;) govern your use of
-        <span id="website-name">this website</span> and related services operated by
+        <span class="js-domain-owned">this website owned by Echopoint Group LLC</span>
+        and related services operated by
         <strong>Echopoint Group LLC</strong> (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or
         &ldquo;our&rdquo;). Please read these terms carefully before accessing or using our platform.
     </p>
@@ -98,17 +99,17 @@
     <div class="contact">
         <p>&copy; 2026 Echopoint Group LLC</p>
         <p>63 N. Burritt Ave Room 100 East PMB1070, Buffalo, WY 82834</p>
-        <p>Website: <span id="domain-name"></span></p>
+        <p>Website: <span class="js-domain-owned">this website owned by Echopoint Group LLC</span></p>
     </div>
 
     <script>
         document.addEventListener("DOMContentLoaded", function () {
             const currentDomain = window.location.hostname;
-            const websiteName = currentDomain.replace(/^www\./, "");
-            const websiteEl = document.getElementById("website-name");
-            const domainEl = document.getElementById("domain-name");
-            if (websiteEl) websiteEl.textContent = websiteName || "this website";
-            if (domainEl) domainEl.textContent = websiteName || currentDomain;
+            const websiteName = currentDomain.replace(/^www\./, "") || "this website";
+            const label = websiteName + " owned by Echopoint Group LLC";
+            document.querySelectorAll(".js-domain-owned").forEach(function (el) {
+                el.textContent = label;
+            });
         });
     </script>
 </body>
