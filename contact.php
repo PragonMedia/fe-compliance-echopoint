@@ -166,7 +166,7 @@ $domain = $_SERVER['SERVER_NAME'];
     <footer class="bg-gray-100 border-t border-t-1 border-t-gray-200 mt-8">
         <div
             class="mx-auto max-w-7xl overflow-hidden px-6 py-8 lg:px-8 text-sm sm:text-md leading-5 sm:leading-6 text-gray-500" style="display: flex;justify-content: space-evenly;align-items: center;">
-            <p>@2025. All rights Reserved. </p>
+            <p>@2026 Echopoint Group LLC. All rights Reserved.</p>
             <p class="text-center text-blue-400">
                 <span>
                     <a href="./privacy.php" target="_blank">Privacy Policy</a> |
