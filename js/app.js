@@ -569,15 +569,15 @@ $("button.form-step-btn[data-form-step='2']").on("click", function () {
   navigateToPage("html3.html", newUrl);
 });
 
-// html3: Age → result (same page). Phone vs Claim Now uses qualified from html2.
+// html3: Age → result (same page). Always show phone CTA (YES/NO both use this path).
 $("button.form-step-btn[data-form-step='3']").on("click", function () {
   var buttonValue = $(this).attr("data-form-value");
   var newUrl = buildUrlWithCurrentParams();
-  var isQualified = newUrl.searchParams.get("qualified") === "yes";
 
   newUrl.searchParams.delete("age");
   newUrl.searchParams.delete("u65consumer");
   newUrl.searchParams.delete("o65consumer");
+  newUrl.searchParams.set("qualified", "yes");
 
   if (buttonValue === "45 - 64") {
     newUrl.searchParams.set("age", "64");
@@ -599,32 +599,23 @@ $("button.form-step-btn[data-form-step='3']").on("click", function () {
   if (claimContactCta) claimContactCta.style.display = "none";
   if (claimWrapper) claimWrapper.style.display = "none";
 
-  if (isQualified) {
-    if (window.callgridConfigOk === false) {
-      showTrackingConfigError(
-        "Tracking unavailable for this page. Route is missing CallGrid configuration.",
-      );
-    }
-    if (resultInstruction) {
-      resultInstruction.textContent =
-        "Tap the button below to call and speak with a licensed insurance agent who will review all of your plan options.";
-    }
-    (async function () {
-      await updatePhoneNumberReactive();
-      var phoneEl = document.getElementById("phone-number");
-      if (phoneEl) {
-        phoneEl.style.display = "block";
-      }
-      startCountdown();
-    })();
-  } else {
-    if (resultInstruction) {
-      resultInstruction.textContent =
-        "Tap the button below to call and speak with a licensed insurance agent who will review all of your plan options.";
-    }
-    showClaimNowButton();
-    startCountdown();
+  if (window.callgridConfigOk === false) {
+    showTrackingConfigError(
+      "Tracking unavailable for this page. Route is missing CallGrid configuration.",
+    );
   }
+  if (resultInstruction) {
+    resultInstruction.textContent =
+      "Tap the button below to call and speak with a licensed insurance agent who will review all of your plan options.";
+  }
+  (async function () {
+    await updatePhoneNumberReactive();
+    var phoneEl = document.getElementById("phone-number");
+    if (phoneEl) {
+      phoneEl.style.display = "block";
+    }
+    startCountdown();
+  })();
 });
 
 $("#claim-now-contact-button").on("click", handleClaimNowClick);
