@@ -1,159 +1,272 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Privacy Policy</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-            color: #333;
-        }
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+        color: #333;
+      }
 
-        h1 {
-            color: #2c3e50;
-            border-bottom: 2px solid #3498db;
-            padding-bottom: 10px;
-        }
+      h1 {
+        color: #2c3e50;
+        border-bottom: 2px solid #3498db;
+        padding-bottom: 10px;
+      }
 
-        h2 {
-            color: #34495e;
-            margin-top: 30px;
-        }
+      h2 {
+        color: #34495e;
+        margin-top: 30px;
+      }
 
-        .date {
-            font-style: italic;
-            color: #7f8c8d;
-            margin-bottom: 20px;
-        }
+      h3 {
+        color: #34495e;
+        margin-top: 20px;
+      }
 
-        .contact {
-            background-color: #f8f9fa;
-            padding: 15px;
-            border-left: 4px solid #3498db;
-            margin-top: 30px;
-        }
+      .date {
+        font-style: italic;
+        color: #7f8c8d;
+        margin-bottom: 20px;
+      }
+
+      .domain-placeholder {
+        text-transform: lowercase;
+      }
+
+      ul {
+        margin-left: 20px;
+      }
     </style>
-</head>
+  </head>
 
-<body>
+  <body>
     <h1>Privacy Policy</h1>
     <div class="date">
-        <p><strong>NOTICE: PRIVACY POLICY UPDATED, EFFECTIVE January 1, 2025</strong></p>
+      <p>Last Updated: 03/14/25</p>
     </div>
 
     <p>
-        This Privacy Policy explains how <strong>Echopoint Group LLC</strong>
-        (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) collects, uses, and
-        safeguards personal information when you visit
-        <span class="js-domain-owned">this website owned by Echopoint Group LLC</span>
-        and related pages.
+      <span class="domain-placeholder">{domain}</span> ("Company," "we," "us,"
+      or "our") respects your privacy and is committed to protecting it through
+      this Privacy Policy. This policy describes how we collect, use, disclose,
+      and safeguard your information when you visit our website or interact with
+      our services.
     </p>
 
-    <div class="contact">
-        <p><strong>Data controller</strong></p>
-        <p><strong>Echopoint Group LLC</strong></p>
-        <p>63 N. Burritt Ave Room 100 East PMB1070, Buffalo, WY 82834</p>
-        <p>
-            Phone:
-            <a href="tel:2252667408">(225) 266-7408</a>
-        </p>
-        <p>
-            Email:
-            <a href="mailto:support@echopointgroup.com">support@echopointgroup.com</a>
-        </p>
-    </div>
-
-    <p>We value your privacy and are committed to protecting your personal information.</p>
-
-    <h2>Scope of This Privacy Policy</h2>
-    <p>This privacy policy describes how Echopoint Group LLC handles personal information collected through this website. Personal information includes any data that can identify you personally, such as your name, address, email address, or phone number, and is not publicly available information.</p>
-
-    <p>This policy only applies to information collected through this website and does not cover practices of other companies we don't control, people we don't employ, or information collected through other means.</p>
-
-    <h2>How We Collect and Use Information</h2>
-    <h3>General Collection Practices</h3>
-    <p>We gather personal information when you interact with our website, use our services, or visit pages on our site or partner websites. We may combine information we collect directly with data obtained from business partners or other companies.</p>
-
-    <p>When you provide information to us, we may request details such as your name, email address, and contact information. Once you share this information with us, you are no longer anonymous to our system.</p>
-
-    <p>We collect data about your interactions with our services and business partners, including details about your use of our products and services.</p>
-
-    <p>Our systems automatically collect and record information from your browser, including your IP address, cookie data, and the pages you visit on our site.</p>
-
-    <p>We use collected information to: personalize your experience, fulfill your service requests, improve our offerings, communicate with you, conduct research, and provide reporting to our internal and external clients.</p>
-
-    <h2>Information Sharing and Disclosure</h2>
-    <p>We do not sell, rent, or share your personal information with unaffiliated third parties, except when you give us permission or under the following specific circumstances:</p>
-
-    <ul>
-        <li>We share information with trusted partners who work with us under confidentiality agreements. These partners may use your information to help us communicate about offers and services, but they cannot independently share this information.</li>
-        <li>We respond to legal requests such as subpoenas, court orders, or legal processes, or when establishing or defending our legal rights.</li>
-        <li>We share information when necessary to investigate, prevent, or take action regarding illegal activities, suspected fraud, threats to safety, violations of our terms, or as required by law.</li>
-        <li>We transfer information if Echopoint Group LLC is acquired or merged with another company. In such cases, we will notify you before your information is transferred to a new privacy policy.</li>
-        <li>We share your information with vendors, suppliers, and advertisers who want to do business with you. While we verify these parties promote relevant products and services, we cannot endorse them unless we explicitly state otherwise.</li>
-    </ul>
-
-    <p>If you prefer not to have your information shared in this manner, please see the opt-out information below. Note that we will retain your information as necessary to maintain our relationship with you, and opting out after we've already shared your information with third parties will not affect their use of that information.</p>
-
-    <p>By using our services, you grant us and our partners the right to contact you regarding various products and services, including Final Expense Insurance. This includes packaging your information as sales leads and sharing it with interested parties. You authorize us to take all reasonable actions necessary to accomplish these purposes.</p>
-
-    <h2>Communication and Marketing Laws</h2>
-    <p>Your use of this website establishes a business relationship with Echopoint Group LLC under CAN-SPAM, the Telephone Consumer Protection Act, and other applicable laws regarding commercial communications. By accessing this website, you agree that we, our agents, or parties to whom we provide your information may contact you via phone calls, including automated dialing systems, pre-recorded messages, or SMS text messages, even if your number is on a do-not-call list, regarding the promotion of goods, services, real property, or other valuable items.</p>
-
-    <h2>Cookie Usage</h2>
-    <p>We may place and access cookies on your computer to enhance your experience.</p>
-    <p>Important information about our cookie usage:</p>
-    <ul>
-        <li>Some features of our website require cookies to function properly.</li>
-        <li>We use cookies to identify you and maintain your session status.</li>
-        <li>Most of our cookies are "session cookies" that are automatically deleted when you close your browser.</li>
-        <li>You can disable cookies in your browser settings, but this may affect your ability to use certain features of our site.</li>
-    </ul>
-
-    <h2>Data Security and Protection</h2>
-    <p>We restrict access to your personal information to employees who need it to provide services to you or perform their job functions.</p>
-
-    <p>We implement physical, electronic, and procedural safeguards to protect your personal information.</p>
-
-    <p>Your data is stored on servers located in the United States. We treat your information as a valuable asset and use various security measures (encryption, passwords, physical security, etc.) to protect it from unauthorized access. However, please understand that third parties may unlawfully intercept communications, and other users may misuse information they collect from our site. While we work diligently to protect your privacy, we cannot guarantee that your personal information will always remain completely private.</p>
-
-    <h2>Your Choices and Opt-Out Rights</h2>
-    <p>If you no longer wish to receive newsletters, promotional materials, or have your information shared with third parties, you may opt out by contacting Echopoint Group LLC using the information provided above. We will process such requests as quickly as commercially possible, though this may take up to 30 days or longer due to batch processing requirements. If you opt out and later provide your information to us again under circumstances that allow us to use it, we will consider your opt-out request as withdrawn.</p>
-
-    <p>Please note that once we have shared your information with third parties, it may be impractical to stop them from continuing to use that information, and opting out may not prevent all third parties from using your data.</p>
-
-    <h2>Policy Updates</h2>
-    <p>We may update this privacy policy from time to time. We will notify you of significant changes to how we handle personal information by sending a notice to your registered email address or by posting a notice on our website.</p>
-
-    <h2>Contact Us</h2>
     <p>
-        Questions about this Privacy Policy can be sent to Echopoint Group LLC using the
-        contact details above or by emailing
-        <a href="mailto:support@echopointgroup.com">support@echopointgroup.com</a>.
+      By using this website, you consent to the data practices described in this
+      policy.
     </p>
 
-    <div class="contact">
-        <p>&copy; 2026 Echopoint Group LLC</p>
-        <p>63 N. Burritt Ave Room 100 East PMB1070, Buffalo, WY 82834</p>
-        <p>Website: <span class="js-domain-owned">this website owned by Echopoint Group LLC</span></p>
-    </div>
+    <h2>1. Information We Collect</h2>
+    <p>We collect information in the following categories:</p>
+
+    <h3>A. Personal Information You Provide</h3>
+    <p>
+      When you voluntarily submit information through forms or interactions on
+      the website, we may collect:
+    </p>
+    <ul>
+      <li>Full name</li>
+      <li>Email address</li>
+      <li>Phone number</li>
+      <li>Zip code, city, or state of residence</li>
+      <li>Age or general eligibility information (where applicable)</li>
+      <li>Information related to your inquiry or request</li>
+    </ul>
+
+    <h3>B. Information Collected Automatically</h3>
+    <p>When you access or use the website, we may automatically collect certain information, including:</p>
+    <ul>
+      <li>IP address</li>
+      <li>Browser type and version</li>
+      <li>Device type and operating system</li>
+      <li>Pages visited and referring URLs</li>
+      <li>Date and time of access</li>
+      <li>Cookie identifiers and similar online identifiers</li>
+    </ul>
+    <p>
+      This information is used for analytics, security, performance monitoring, and
+      compliance purposes.
+    </p>
+
+    <h3>C. Sensitive Personal Information</h3>
+    <p>We do not collect sensitive personal information, including but not limited to:</p>
+    <ul>
+      <li>Social Security numbers</li>
+      <li>Government-issued identification numbers</li>
+      <li>Bank account or payment card details</li>
+      <li>Biometric identifiers</li>
+      <li>Precise geolocation data</li>
+    </ul>
+
+    <h2>2. How We Use Your Information</h2>
+    <p>We use collected information for the following purposes:</p>
+    <ul>
+      <li>To provide requested information or services</li>
+      <li>To connect users with relevant insurance or benefit providers</li>
+      <li>To respond to inquiries or support requests</li>
+      <li>To improve website functionality and user experience</li>
+      <li>To conduct analytics and performance measurement</li>
+      <li>To comply with legal, regulatory, and compliance obligations</li>
+      <li>To prevent fraud, abuse, or malicious activity</li>
+    </ul>
+
+    <h2>3. Legal Basis for Processing (GDPR)</h2>
+    <p>
+      For users located in the European Economic Area (EEA), we process personal
+      data under the following legal bases:
+    </p>
+    <ul>
+      <li>Consent (when you submit information voluntarily)</li>
+      <li>Legitimate Interest (site analytics, security, fraud prevention)</li>
+      <li>Contractual Necessity (when providing requested services)</li>
+      <li>Legal Obligation (regulatory or compliance requirements)</li>
+    </ul>
+
+    <h2>4. Cookies and Tracking Technologies</h2>
+    <p>
+      We use cookies and similar tracking technologies to enable essential website functionality, analyze traffic and site usage, and improve performance and user experience.
+    </p>
+    <p>
+      These technologies may collect information such as IP address, browser type, device information, pages visited, referring URLs, and interaction data.
+    </p>
+    <p>
+      Where required by applicable law, we obtain user consent for cookies and tracking technologies via a visible consent mechanism.
+    </p>
+    <p>
+      Users may control or disable cookies through their browser or device settings. Please note that disabling cookies may limit certain features or functionality of the website.
+    </p>
+
+    <h2>5. Sharing of Information</h2>
+    <p>We may share information in the following circumstances:</p>
+    <ul>
+      <li>
+        With trusted service providers, vendors, or partners who perform
+        services on our behalf
+      </li>
+      <li>With insurance or benefits partners to fulfill user requests</li>
+      <li>To comply with legal obligations or lawful requests</li>
+      <li>
+        To protect the rights, safety, or property of users or the Company
+      </li>
+    </ul>
+    <p>
+      We do not knowingly sell personal information in the traditional sense.
+      However, certain data disclosures may be considered a "sale" or "sharing"
+      under applicable privacy laws.
+    </p>
+
+    <h2>6. Your Privacy Rights</h2>
+    <p>Depending on your location, you may have the right to:</p>
+    <ul>
+      <li>Request access to your personal data</li>
+      <li>Request correction or deletion of your data</li>
+      <li>Opt out of the sale or sharing of personal information</li>
+      <li>Limit or object to certain data processing</li>
+      <li>Withdraw consent at any time</li>
+    </ul>
+
+    <h3>California Residents (CCPA / CPRA)</h3>
+    <p>California residents have the right to:</p>
+    <ul>
+      <li>Know what personal information is collected</li>
+      <li>Request deletion of personal information</li>
+      <li>Opt out of the sale or sharing of personal information</li>
+      <li>Not be discriminated against for exercising privacy rights</li>
+    </ul>
+    <p>Requests may be submitted using the <a href="/contact" style="color: #3b82f6; text-decoration: underline;">contact us form</a>.</p>
+
+    <h2>7. Data Retention</h2>
+    <p>We retain personal information only for as long as necessary to:</p>
+    <ul>
+      <li>Fulfill the purposes outlined in this policy</li>
+      <li>Comply with legal and regulatory requirements</li>
+      <li>Resolve disputes and enforce agreements</li>
+    </ul>
+    <p>
+      Retention periods vary depending on data type and purpose, typically
+      ranging from 12 to 36 months, unless longer retention is required by law.
+    </p>
+
+    <h2>8. Data Security</h2>
+    <p>
+      We implement reasonable administrative, technical, and physical safeguards
+      designed to protect personal information from unauthorized access, misuse,
+      or disclosure. However, no system is completely secure, and we cannot
+      guarantee absolute security.
+    </p>
+
+    <h2>9. Third-Party Websites</h2>
+    <p>
+      This website may contain links to third-party sites. We are not
+      responsible for the privacy practices or content of those third-party
+      websites.
+    </p>
+
+    <h2>10. Children's Privacy</h2>
+    <p>
+      This website is not intended for individuals under the age of 18. We do
+      not knowingly collect personal information from children.
+    </p>
+
+    <h2>11. Changes to This Policy</h2>
+    <p>
+      If we make material changes, we will update the "Last Updated" date at the top of this Privacy Policy and may provide additional notice as required by applicable law.
+    </p>
+
+    <h2>12. Contact Information</h2>
+    <p>
+      If you have questions about this Privacy Policy or wish to exercise your
+      privacy rights, please
+      <strong
+        ><a href="/contact" style="color: #3b82f6; text-decoration: underline"
+          >contact us</a
+        ></strong
+      >.
+    </p>
 
     <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const currentDomain = window.location.hostname;
-            const websiteName = currentDomain.replace(/^www\./, "") || "this website";
-            const label = websiteName + " owned by Echopoint Group LLC";
-            document.querySelectorAll(".js-domain-owned").forEach(function (el) {
-                el.textContent = label;
-            });
+      // Replace domain placeholder with: {domain} owned by Echopoint Group LLC
+      (function () {
+        const hostname = window.location.hostname;
+        const domain = hostname.replace(/^www\./, "") || "this website";
+        const ownedLabel = domain + " owned by Echopoint Group LLC";
+        const domainElements = document.querySelectorAll(".domain-placeholder");
+        domainElements.forEach((element) => {
+          let text = element.textContent;
+          if (text.includes("{domain}")) {
+            element.textContent = text.replace("{domain}", ownedLabel);
+          }
         });
+      })();
     </script>
-</body>
-
+    <footer class="bg-gray-100 border-t border-t-1 border-t-gray-200 mt-24">
+      <div
+        class="mx-auto max-w-7xl overflow-hidden px-6 py-8 lg:px-8 text-sm sm:text-md leading-5 sm:leading-6 text-gray-500"
+        style="
+          display: flex;
+          justify-content: space-evenly;
+          align-items: center;
+        "
+      >
+        <p>@2026 Echopoint Group LLC. All rights Reserved.</p>
+        <p class="text-center" style="color: #333">
+          <span>
+            <a href="./privacy.php">Privacy Policy</a> |
+            <a href="./terms.php">Terms &amp; Conditions</a> |
+            <a href="./contact.php">Contact Us</a>
+          </span>
+        </p>
+      </div>
+    </footer>
+  </body>
 </html>

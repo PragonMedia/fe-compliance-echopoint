@@ -1,117 +1,264 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Terms and Conditions</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-            color: #333;
-        }
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+        color: #333;
+      }
 
-        h1 {
-            color: #2c3e50;
-            border-bottom: 2px solid #3498db;
-            padding-bottom: 10px;
-        }
+      h1 {
+        color: #2c3e50;
+        border-bottom: 2px solid #3498db;
+        padding-bottom: 10px;
+      }
 
-        h2 {
-            color: #34495e;
-            margin-top: 30px;
-        }
+      h2 {
+        color: #34495e;
+        margin-top: 30px;
+      }
 
-        .date {
-            font-style: italic;
-            color: #7f8c8d;
-            margin-bottom: 20px;
-        }
+      .date {
+        font-style: italic;
+        color: #7f8c8d;
+        margin-bottom: 20px;
+      }
 
-        .contact {
-            background-color: #f8f9fa;
-            padding: 15px;
-            border-left: 4px solid #3498db;
-            margin-top: 30px;
-        }
+      .domain-placeholder {
+        text-transform: lowercase;
+      }
     </style>
-</head>
+  </head>
 
-<body>
+  <body>
     <h1>Terms & Conditions</h1>
     <div class="date">
-        <p>Last updated: January 1, 2025</p>
+      <p>Last Updated: 03/14/25</p>
     </div>
 
     <p>
-        These Terms and Conditions (&ldquo;Terms&rdquo;) govern your use of
-        <span class="js-domain-owned">this website owned by Echopoint Group LLC</span>
-        and related services operated by
-        <strong>Echopoint Group LLC</strong> (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or
-        &ldquo;our&rdquo;). Please read these terms carefully before accessing or using our platform.
+      Welcome to <span class="domain-placeholder">{domain}</span> ("Company,"
+      "we," "us," or "our"). These Terms & Conditions ("Terms") govern your
+      access to and use of the website located at
+      <span class="domain-placeholder">{domain}</span>
+      (the "Site") and any related content, features, or services offered
+      through the Site (collectively, the "Services").
     </p>
-
-    <div class="contact">
-        <p><strong>Echopoint Group LLC</strong></p>
-        <p>63 N. Burritt Ave Room 100 East PMB1070, Buffalo, WY 82834</p>
-        <p>
-            Phone:
-            <a href="tel:2252667408">(225) 266-7408</a>
-        </p>
-        <p>
-            Email:
-            <a href="mailto:support@echopointgroup.com">support@echopointgroup.com</a>
-        </p>
-    </div>
-
-    <p>By accessing or using our website, you agree to be bound by these Terms. These Terms apply to all visitors, users, and anyone who accesses or uses our services.</p>
-
-    <p>If you do not agree with any part of these Terms, you may not access or use our services. These Terms constitute a legally binding agreement between you and Echopoint Group LLC.</p>
-
-    <h2>Third-Party Websites and Services</h2>
-    <p>Our website may contain links to external websites or services that are not owned or controlled by Echopoint Group LLC.</p>
-
-    <p>We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party websites or services. You acknowledge and agree that Echopoint Group LLC shall not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with your use of or reliance on any such content, goods, or services available on or through any such websites or services.</p>
-
-    <p>We strongly recommend that you review the terms and conditions and privacy policies of any third-party websites or services that you visit through links on our site.</p>
-
-    <h2>Applicable Law</h2>
-    <p>These Terms shall be interpreted and governed in accordance with the laws of the State of Wyoming, United States, without regard to its conflict of law provisions.</p>
-
-    <p>Our failure to enforce any right or provision of these Terms will not be considered a waiver of those rights. If any provision of these Terms is held to be invalid or unenforceable by a court, the remaining provisions of these Terms will remain in effect. These Terms constitute the entire agreement between you and Echopoint Group LLC regarding our services and supersede and replace any prior agreements we might have regarding the services.</p>
-
-    <h2>Modifications to Terms</h2>
-    <p>Echopoint Group LLC reserves the right, at our sole discretion, to modify or replace these Terms at any time. If a revision is material, we will try to provide at least 30 days notice prior to any new terms taking effect. What constitutes a material change will be determined at our sole discretion.</p>
-
-    <p>By continuing to access or use our services after those revisions become effective, you agree to be bound by the revised terms. If you do not agree to the new terms, please discontinue using our services.</p>
-
-    <h2>Contact</h2>
     <p>
-        Questions about these Terms can be sent to Echopoint Group LLC at
-        <a href="mailto:support@echopointgroup.com">support@echopointgroup.com</a>
-        or using the contact details above.
+      By accessing or using the Site, you acknowledge that you have read,
+      understood, and agree to be bound by these Terms and our Privacy Policy.
+      If you do not agree with these Terms, you must discontinue use of the Site
+      immediately.
     </p>
 
-    <div class="contact">
-        <p>&copy; 2026 Echopoint Group LLC</p>
-        <p>63 N. Burritt Ave Room 100 East PMB1070, Buffalo, WY 82834</p>
-        <p>Website: <span class="js-domain-owned">this website owned by Echopoint Group LLC</span></p>
-    </div>
+    <h2>1. Eligibility</h2>
+    <p>
+      You must be at least 18 years of age and capable of entering into a
+      legally binding agreement to use this Site. By using the Site, you
+      represent and warrant that you meet these requirements.
+    </p>
+
+    <h2>2. Nature of the Services</h2>
+    <p>
+      <span class="domain-placeholder">{domain}</span> is an independent
+      informational and lead generation platform. We do not provide insurance,
+      financial, medical, legal, or other professional services directly.
+    </p>
+    <p>
+      The Site is designed to provide general information and, where applicable,
+      to help users connect with independent third-party providers based on user
+      inquiries or requests. Any services or products offered by third-party
+      providers are governed solely by the terms and agreements between you and
+      those providers.
+    </p>
+    <p>
+      We are not a government agency, are not affiliated with any government
+      program, and do not guarantee eligibility, approval, pricing, or outcomes
+      of any kind.
+    </p>
+
+    <h2>3. Use of the Site</h2>
+    <p>
+      You agree to use the Site only for lawful purposes and in compliance with
+      all applicable laws and regulations. You agree not to:
+    </p>
+    <ul>
+      <li>
+        Use the Site in any way that violates applicable laws or regulations
+      </li>
+      <li>Attempt to gain unauthorized access to the Site or its systems</li>
+      <li>Transmit harmful, misleading, abusive, or fraudulent content</li>
+      <li>Interfere with the security or proper functioning of the Site</li>
+    </ul>
+    <p>
+      We reserve the right to restrict or terminate access to the Site at our
+      discretion if these Terms are violated.
+    </p>
+
+    <h2>4. Third-Party Links and Providers</h2>
+    <p>
+      The Site may contain links to third-party websites or services. These
+      links are provided for convenience only and do not constitute endorsement.
+    </p>
+    <p>We do not control and are not responsible for:</p>
+    <ul>
+      <li>Third-party websites or content</li>
+      <li>Third-party privacy practices</li>
+      <li>Products, services, or representations made by third parties</li>
+    </ul>
+    <p>
+      Your interactions with third-party providers are solely between you and
+      those providers.
+    </p>
+
+    <h2>5. Intellectual Property</h2>
+    <p>
+      All content on the Site, including text, graphics, logos, design elements,
+      and software, is owned by or licensed to
+      <span class="domain-placeholder">{domain}</span> and is protected by
+      applicable intellectual property laws.
+    </p>
+    <p>
+      You may not copy, reproduce, distribute, modify, or exploit any Site
+      content without our prior written consent.
+    </p>
+
+    <h2>6. Privacy</h2>
+    <p>
+      By using this site you understand and agree that we may collect personal information as described in our
+      <a href="/privacy" style="color: #3b82f6; text-decoration: underline"
+        >Privacy Policy</a
+      > and that submitting personal information constitutes consent for the purposes described in that policy..
+    </p>
+
+    <h2>7. Disclaimers</h2>
+    <p>
+      THE SITE AND SERVICES ARE PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT
+      WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED.
+    </p>
+    <p>
+      TO THE FULLEST EXTENT PERMITTED BY LAW, WE DISCLAIM ALL WARRANTIES,
+      INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+      PURPOSE, AND NON-INFRINGEMENT.
+    </p>
+    <p>
+      We do not warrant that the Site will be uninterrupted, error-free, secure,
+      or accurate.
+    </p>
+
+    <h2>8. Limitation of Liability</h2>
+    <p>
+      TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL
+      <span class="domain-placeholder">{domain}</span>, ITS AFFILIATES, OWNERS,
+      OFFICERS, EMPLOYEES, OR AGENTS BE LIABLE FOR ANY INDIRECT, INCIDENTAL,
+      CONSEQUENTIAL, SPECIAL, OR EXEMPLARY DAMAGES ARISING FROM OR RELATED TO
+      YOUR USE OF THE SITE OR SERVICES.
+    </p>
+
+    <h2>9. Indemnification</h2>
+    <p>
+      You agree to indemnify and hold harmless
+      <span class="domain-placeholder">{domain}</span> and its affiliates from
+      any claims, damages, losses, liabilities, or expenses (including
+      reasonable attorneys' fees) arising out of your use of the Site, violation
+      of these Terms, or infringement of any rights of another party.
+    </p>
+
+    <h2>10. Governing Law and Venue</h2>
+    <p>
+      These Terms are governed by and construed in accordance with the laws of
+      the State of Wyoming, without regard to conflict-of-law principles.
+    </p>
+    <p>
+      Any legal action arising from or related to these Terms or the Site shall
+      be brought exclusively in the state or federal courts located in Wyoming.
+    </p>
+
+    <h2>11. Changes to These Terms</h2>
+    <p>
+      We may update these Terms from time to time. When we do, we will revise
+      the "Last Updated" date at the top of this page.
+    </p>
+    <p>
+      We encourage you to review these Terms periodically. Your continued use of
+      the Site after any changes become effective constitutes your acceptance of
+      the revised Terms.
+    </p>
+
+    <h2>12. Severability</h2>
+    <p>
+      If any provision of these Terms is found to be invalid or unenforceable,
+      the remaining provisions shall remain in full force and effect.
+    </p>
+
+    <h2>13. No Waiver</h2>
+    <p>
+      Our failure to enforce any right or provision of these Terms shall not
+      constitute a waiver of such right or provision.
+    </p>
+
+    <h2>14. Entire Agreement</h2>
+    <p>
+      These Terms, together with our Privacy Policy, constitute the entire
+      agreement between you and
+      <span class="domain-placeholder">{domain}</span> regarding use of the Site
+      and supersede any prior agreements or understandings.
+    </p>
+
+    <h2>15. Contact Information</h2>
+    <p>
+      If you have questions about these Terms, you may
+      <a href="/contact" style="color: #3b82f6; text-decoration: underline"
+        >contact us</a
+      >.
+    </p>
 
     <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const currentDomain = window.location.hostname;
-            const websiteName = currentDomain.replace(/^www\./, "") || "this website";
-            const label = websiteName + " owned by Echopoint Group LLC";
-            document.querySelectorAll(".js-domain-owned").forEach(function (el) {
-                el.textContent = label;
-            });
+      // Replace domain placeholders with: {domain} owned by Echopoint Group LLC
+      (function () {
+        const hostname = window.location.hostname;
+        const domain = hostname.replace(/^www\./, "") || "this website";
+        const ownedLabel = domain + " owned by Echopoint Group LLC";
+        const domainElements = document.querySelectorAll(".domain-placeholder");
+        domainElements.forEach((element) => {
+          let text = element.textContent;
+          if (text.includes("{Domain}")) {
+            element.textContent = text.replace(
+              "{Domain}",
+              ownedLabel.toUpperCase()
+            );
+          } else if (text.includes("{domain}")) {
+            element.textContent = text.replace("{domain}", ownedLabel);
+          }
         });
+      })();
     </script>
-</body>
-
+    <footer class="bg-gray-100 border-t border-t-1 border-t-gray-200 mt-24">
+      <div
+        class="mx-auto max-w-7xl overflow-hidden px-6 py-8 lg:px-8 text-sm sm:text-md leading-5 sm:leading-6 text-gray-500"
+        style="
+          display: flex;
+          justify-content: space-evenly;
+          align-items: center;
+        "
+      >
+        <p>@2026 Echopoint Group LLC. All rights Reserved.</p>
+        <p class="text-center" style="color: #333">
+          <span>
+            <a href="./privacy.php">Privacy Policy</a> |
+            <a href="./terms.php">Terms &amp; Conditions</a> |
+            <a href="./contact.php">Contact Us</a>
+          </span>
+        </p>
+      </div>
+    </footer>
+  </body>
 </html>
