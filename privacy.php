@@ -37,10 +37,6 @@
         margin-bottom: 20px;
       }
 
-      .domain-placeholder {
-        text-transform: lowercase;
-      }
-
       ul {
         margin-left: 20px;
       }

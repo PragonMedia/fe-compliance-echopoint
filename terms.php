@@ -32,9 +32,6 @@
         margin-bottom: 20px;
       }
 
-      .domain-placeholder {
-        text-transform: lowercase;
-      }
     </style>
   </head>
 
@@ -230,13 +227,10 @@
         const domainElements = document.querySelectorAll(".domain-placeholder");
         domainElements.forEach((element) => {
           let text = element.textContent;
-          if (text.includes("{Domain}")) {
-            element.textContent = text.replace(
-              "{Domain}",
-              ownedLabel.toUpperCase()
-            );
-          } else if (text.includes("{domain}")) {
-            element.textContent = text.replace("{domain}", ownedLabel);
+          if (text.includes("{Domain}") || text.includes("{domain}")) {
+            element.textContent = text
+              .replace("{Domain}", ownedLabel)
+              .replace("{domain}", ownedLabel);
           }
         });
       })();
