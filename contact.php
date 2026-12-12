@@ -131,6 +131,20 @@ $domain = $_SERVER['SERVER_NAME'];
             <h1 class="contact-title">Contact Us</h1>
         </div>
 
+        <div class="company-details" style="padding: 1.25rem 2rem 0; color: #374151; line-height: 1.6;">
+            <p style="margin: 0 0 0.35rem;"><strong>Echopoint Group LLC</strong></p>
+            <p style="margin: 0;">63 N. Burritt Ave. Rm 100 E PMB1070</p>
+            <p style="margin: 0;">Buffalo, WY 82834</p>
+            <p style="margin: 0.75rem 0 0;">
+                Phone:
+                <a href="tel:2252667408">(225) 266-7408</a>
+            </p>
+            <p style="margin: 0.25rem 0 0;">
+                Email:
+                <a href="mailto:support@echopointgroupllc.com">support@echopointgroupllc.com</a>
+            </p>
+        </div>
+
         <form class="contact-form" action="#" method="POST">
             <div class="form-row">
                 <div class="form-group">

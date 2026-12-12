@@ -503,24 +503,16 @@ function showResultPanel() {
       "You are eligible to review final insurance plans with a licensed insurance agent";
 }
 
-// html1: Get Started → html2
+// html1: Get Started → html3 (age). Citizenship step removed.
 $("#get-started-btn").on("click", function () {
   var url = buildUrlWithCurrentParams();
+  url.searchParams.delete("qualified");
+  url.searchParams.set("qualified", "yes");
   window.history.replaceState({}, "", url);
-  navigateToPage("html2.html", url);
+  navigateToPage("html3.html", url);
 });
 
-// html2: U.S. Citizen → html3 (YES and NO both use qualified path)
-$("button.form-step-btn[data-form-step='2']").on("click", function () {
-  var newUrl = buildUrlWithCurrentParams();
-
-  newUrl.searchParams.delete("qualified");
-  newUrl.searchParams.set("qualified", "yes");
-
-  navigateToPage("html3.html", newUrl);
-});
-
-// html3: Age → result (same page). Always show phone CTA (YES/NO both use this path).
+// html3: Age → result (same page). Always show phone CTA.
 $("button.form-step-btn[data-form-step='3']").on("click", function () {
   var buttonValue = $(this).attr("data-form-value");
   var newUrl = buildUrlWithCurrentParams();
