@@ -88,39 +88,7 @@ if ($originalReferrer) {
   }
 }
 
-// Check if user has the correct key parameter
-$hasKey = false;
-$keyParam = '';
-
-// Try to get key from $_GET first
-if (isset($_GET['key'])) {
-  $keyParam = $_GET['key'];
-  $hasKey = strtoupper(trim($keyParam)) === 'X184GA';
-} else {
-  // If $_GET doesn't work, try parsing QUERY_STRING directly
-  $queryString = $_SERVER['QUERY_STRING'] ?? '';
-  if ($queryString) {
-    parse_str($queryString, $parsedParams);
-    if (isset($parsedParams['key'])) {
-      $keyParam = $parsedParams['key'];
-      $hasKey = strtoupper(trim($keyParam)) === 'X184GA';
-    }
-  }
-
-  // If still no key, try to extract from referrer URL
-  if (!$hasKey && $currentReferrer) {
-    $referrerUrl = parse_url($currentReferrer);
-    if (isset($referrerUrl['query'])) {
-      parse_str($referrerUrl['query'], $referrerParams);
-      if (isset($referrerParams['key'])) {
-        $keyParam = $referrerParams['key'];
-        $hasKey = strtoupper(trim($keyParam)) === 'X184GA';
-      }
-    }
-  }
-}
-
-// Get clickid parameter for failed verification
+// Get clickid parameter
 $clickidParam = '';
 
 // Try to get clickid from $_GET first
@@ -148,17 +116,14 @@ if (isset($_GET['clickid'])) {
   }
 }
 
-// Determine gtg value based on analysis logic
+// Determine gtg value based on referrer analysis only (no key cloak)
 $gtg = null; // Default to legitimate traffic
 
-// Logic:
-// gtg=1 if user came from spy referrer OR doesn't have "key=X184GA"
-// If they pass all tests, don't send gtg to CallGrid (gtg=null)
-
-if ($cameFromReferrer || !$hasKey) {
-  $gtg = 1; // Invalid traffic - set gtg=1
+// gtg=1 if user came from spy/competitor referrer
+if ($cameFromReferrer) {
+  $gtg = 1;
 } else {
-  $gtg = null; // Legitimate traffic - don't send gtg parameter
+  $gtg = null;
 }
 
 // Return analysis result
@@ -166,7 +131,6 @@ echo json_encode([
   'success' => true,
   'gtg' => $gtg,
   'cameFromReferrer' => $cameFromReferrer,
-  'hasKey' => $hasKey,
   'clickid' => $clickidParam,
   'originalReferrer' => $originalReferrer,
   'currentReferrer' => $currentReferrer,

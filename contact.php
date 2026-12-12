@@ -169,6 +169,7 @@ $domain = $_SERVER['SERVER_NAME'];
             <p>@2026 Echopoint Group LLC. All rights Reserved.</p>
             <p class="text-center text-blue-400">
                 <span>
+                    <a href="./about.php" target="_blank">About Us</a> |
                     <a href="./privacy.php" target="_blank">Privacy Policy</a> |
                     <a href="./terms.php" target="_blank">Terms &amp; Conditions</a> |
                     <a href="./contact.php" target="_blank">Contact Us</a>

@@ -42,12 +42,61 @@ main {
   max-width: 42rem;
   margin-left: auto;
   margin-right: auto;
-  padding: 1.5rem 1rem 6rem;
+  padding: 1.5rem 1rem 2rem;
   text-align: center;
 }
 @media (min-width: 640px) {
   .form-container {
-    padding: 1.25rem 1rem 6rem;
+    padding: 1.25rem 1rem 2rem;
+  }
+}
+
+.about-section {
+  max-width: 48rem;
+  margin: 0.5rem auto 2.5rem;
+  padding: 1.5rem 1.25rem 0;
+  text-align: left;
+  border-top: 1px solid #d1d5db;
+}
+.about-section-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: stretch;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 1.25rem 0 0;
+}
+.about-section-img {
+  width: 100%;
+  height: auto;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 0;
+  display: block;
+}
+.about-section-copy h2 {
+  margin: 0 0 10px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #374151;
+}
+.about-section-copy p {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: #4b5563;
+}
+@media (max-width: 640px) {
+  .about-section-img {
+    max-height: 240px;
+  }
+  .about-section-copy h2 {
+    font-size: 1.35rem;
+  }
+  .about-section-copy p {
+    font-size: 1rem;
   }
 }
 

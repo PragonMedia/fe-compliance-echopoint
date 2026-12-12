@@ -70,12 +70,17 @@ function trackGTG(e) {
     const originalUrl = new URL(window.location.href);
     const originalParams = {};
     originalUrl.searchParams.forEach((value, key) => {
+      if (key === "key") return;
       originalParams[key] = value;
     });
     sessionStorage.setItem(
       "original_url_params",
       JSON.stringify(originalParams),
     );
+    if (originalUrl.searchParams.has("key")) {
+      originalUrl.searchParams.delete("key");
+      window.history.replaceState({}, "", originalUrl.toString());
+    }
 
     if (Object.keys(originalParams).length > 0) {
       console.log("Original URL parameters captured:", originalParams);

@@ -1,11 +1,12 @@
 // Helper function to preserve all original URL parameters when modifying URL
-// This ensures tracking parameters (bbg_*, mb, account, angle, key, channel, etc.) are never lost
+// This ensures tracking parameters (bbg_*, mb, account, angle, channel, etc.) are never lost
 function preserveUrlParams(url) {
   const storedParams = sessionStorage.getItem("original_url_params");
   if (storedParams) {
     try {
       const originalParams = JSON.parse(storedParams);
       for (const [k, v] of Object.entries(originalParams)) {
+        if (k === "key") continue;
         if (!url.searchParams.has(k) && v != null && v !== "") {
           url.searchParams.set(k, v);
         }
@@ -14,12 +15,14 @@ function preserveUrlParams(url) {
       console.error("Error preserving original params:", e);
     }
   }
+  url.searchParams.delete("key");
   return url;
 }
 
 function buildUrlWithCurrentParams() {
   let url = new URL(window.location.href);
   url = preserveUrlParams(url);
+  url.searchParams.delete("key");
   return url;
 }
 
@@ -500,58 +503,6 @@ function showResultPanel() {
       "You are eligible to review final insurance plans with a licensed insurance agent";
 }
 
-// Drop this HTML on your external host, then set CLAIM_REDIRECT_HREF to that full URL.
-var CLAIM_REDIRECT_HREF = "https://plancompared.com/multi";
-var CLAIM_CLOAK_FAIL_URL = "https://www.google.com";
-
-function buildClaimNowHref() {
-  var url = buildUrlWithCurrentParams();
-
-  // Medicare No (Claim Now): keep all params except clickid/rtkcid
-  url.searchParams.delete("clickid");
-  url.searchParams.delete("rtkcid");
-
-  var target = new URL(CLAIM_REDIRECT_HREF, window.location.href);
-  target.search = url.search;
-  return target.toString();
-}
-
-function showClaimNowButton() {
-  var claimContactCta = document.getElementById("claim-now-contact-button");
-  var claimWrapper = document.getElementById("claim-now-wrapper");
-  if (claimWrapper) {
-    claimWrapper.style.display = "none";
-    var iframe = document.getElementById("claim-now-iframe");
-    if (iframe) iframe.src = "";
-  }
-  if (claimContactCta) {
-    claimContactCta.style.display = "block";
-  }
-}
-
-function handleClaimNowClick(e) {
-  if (e) {
-    e.preventDefault();
-    e.stopPropagation();
-  }
-
-  try {
-    if (typeof fbq === "function") {
-      fbq("track", "Lead");
-    }
-  } catch (err) {}
-
-  var url = buildUrlWithCurrentParams();
-  // Cloak here too: no key must never hit /contact or the offer hop
-  if (url.searchParams.get("key") !== "X184GA") {
-    window.location.replace(CLAIM_CLOAK_FAIL_URL);
-    return;
-  }
-
-  // Same tab only
-  window.location.replace(buildClaimNowHref());
-}
-
 // html1: Get Started → html2
 $("#get-started-btn").on("click", function () {
   var url = buildUrlWithCurrentParams();
@@ -591,13 +542,9 @@ $("button.form-step-btn[data-form-step='3']").on("click", function () {
   showResultPanel();
 
   var phoneCta = document.getElementById("phone-number");
-  var claimContactCta = document.getElementById("claim-now-contact-button");
-  var claimWrapper = document.getElementById("claim-now-wrapper");
   var resultInstruction = document.getElementById("form-result-instruction");
 
   if (phoneCta) phoneCta.style.display = "none";
-  if (claimContactCta) claimContactCta.style.display = "none";
-  if (claimWrapper) claimWrapper.style.display = "none";
 
   if (window.callgridConfigOk === false) {
     showTrackingConfigError(
@@ -617,8 +564,6 @@ $("button.form-step-btn[data-form-step='3']").on("click", function () {
     startCountdown();
   })();
 });
-
-$("#claim-now-contact-button").on("click", handleClaimNowClick);
 
 let userId = localStorage.getItem("user_id");
 if (!userId) {
