@@ -27,9 +27,10 @@ function buildUrlWithCurrentParams() {
 }
 
 function navigateToPage(filename, url) {
-  const target = new URL(filename, window.location.href);
-  target.search = url.search;
-  window.location.href = target.toString();
+  // Single-page lander: keep users on the current URL (no html1/html2/html3 hops).
+  if (url) {
+    window.history.replaceState({}, "", url);
+  }
 }
 
 const CALLGRID_NUMBER_TIMEOUT_MS = 2000;
@@ -488,11 +489,13 @@ function startCountdown() {
 }
 
 function showResultPanel() {
+  var gateStep = document.getElementById("gate-step");
   var questionPanel =
     document.getElementById("age-question") ||
     document.getElementById("medicare-question");
   var resultPanel = document.getElementById("form-result");
   var mainTitle = document.querySelector(".form-main-title");
+  if (gateStep) gateStep.style.display = "none";
   if (questionPanel) questionPanel.style.display = "none";
   if (resultPanel) {
     resultPanel.style.display = "block";
@@ -500,19 +503,23 @@ function showResultPanel() {
   }
   if (mainTitle)
     mainTitle.textContent =
-      "You are eligible to review final insurance plans with a licensed insurance agent";
+      "You are eligible to review Final Expense Insurance Plans with a licensed insurance agent";
 }
 
-// html1: Get Started → html3 (age). Citizenship step removed.
+// Gate: Get Started → age step (same page, no URL file hop).
 $("#get-started-btn").on("click", function () {
   var url = buildUrlWithCurrentParams();
   url.searchParams.delete("qualified");
   url.searchParams.set("qualified", "yes");
   window.history.replaceState({}, "", url);
-  navigateToPage("html3.html", url);
+
+  var gateStep = document.getElementById("gate-step");
+  var ageQuestion = document.getElementById("age-question");
+  if (gateStep) gateStep.style.display = "none";
+  if (ageQuestion) ageQuestion.style.display = "block";
 });
 
-// html3: Age → result (same page). Always show phone CTA.
+// Age → result (same page). Always show phone CTA.
 $("button.form-step-btn[data-form-step='3']").on("click", function () {
   var buttonValue = $(this).attr("data-form-value");
   var newUrl = buildUrlWithCurrentParams();
@@ -545,7 +552,7 @@ $("button.form-step-btn[data-form-step='3']").on("click", function () {
   }
   if (resultInstruction) {
     resultInstruction.textContent =
-      "Tap the button below to call and speak with a licensed insurance agent who will review all of your plan options.";
+      "Tap the button below to call and speak with a licensed insurance agent who will review all of your plan options depending on your age.";
   }
   (async function () {
     await updatePhoneNumberReactive();

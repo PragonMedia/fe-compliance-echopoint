@@ -124,7 +124,7 @@ $domain = $_SERVER['SERVER_NAME'];
 
 <body style="background-color: #f3f4f6; min-height: 100vh;">
 
-    <a href="./index.html" class="back-link">← Back</a>
+    <a href="./" class="back-link">← Back</a>
 
     <div class="contact-card">
         <div class="contact-header">

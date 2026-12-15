@@ -30,7 +30,7 @@
 </head>
 
 <body>
-    <a href="./index.html" class="back-link">&larr; Back</a>
+    <a href="./" class="back-link">&larr; Back</a>
 
     <div class="about-page-wrap">
       <section id="about" class="about-section" aria-label="About Us">
