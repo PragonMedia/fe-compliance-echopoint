@@ -137,7 +137,7 @@ $domain = $_SERVER['SERVER_NAME'];
             <p style="margin: 0;">Buffalo, WY 82834</p>
             <p style="margin: 0.75rem 0 0;">
                 Phone:
-                <a href="tel:2252667408">(225) 266-7408</a>
+                <a href="tel:+1631492382">+1 (631) 492-382</a>
             </p>
             <p style="margin: 0.25rem 0 0;">
                 Email:
