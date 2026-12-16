@@ -1,11 +1,27 @@
-var POST_CALL_REDIRECT_DELAY_MS = 10000;
-var POST_CALL_REDIRECT_BASE = "https://www.qtf3vzawnz.com/NX2GBD/ZZ783F/";
-var postCallRedirectTimerId = null;
+var PLANCOMPARE_BASE = "https://plancompared.com/fe";
+var PLANCOMPARE_REDIRECT_DELAY_MS = 7000;
+var plancompareRedirectTimerId = null;
 
-function getRedirectParam(name) {
+function isMobileForPlancompareRedirect() {
+  if (typeof window.innerWidth === "number" && window.innerWidth < 768) {
+    return true;
+  }
+  var ua = navigator.userAgent || "";
+  return /android|webos|iphone|ipad|ipod|blackberry|iemobile|opera mini/i.test(
+    ua.toLowerCase(),
+  );
+}
+
+function getPlancompareParam(name) {
   var params = new URLSearchParams(window.location.search);
   var value = params.get(name);
   if (value != null && String(value).trim() !== "") return value;
+  if (name === "key") {
+    try {
+      var storedKey = sessionStorage.getItem("plancompare_key");
+      if (storedKey != null && String(storedKey).trim() !== "") return storedKey;
+    } catch (err) {}
+  }
   try {
     var stored = JSON.parse(
       sessionStorage.getItem("original_url_params") || "{}",
@@ -17,19 +33,20 @@ function getRedirectParam(name) {
   return "";
 }
 
-function buildPostCallRedirectUrl() {
-  var clickid =
-    getRedirectParam("clickid") ||
-    getRedirectParam("rtkcid") ||
-    localStorage.getItem("rt_clickid") ||
-    "";
-  var url = new URL(POST_CALL_REDIRECT_BASE);
-  url.searchParams.set("uid", "4956");
-  url.searchParams.set("sub1", getRedirectParam("sub18"));
-  url.searchParams.set("sub3", clickid);
-  url.searchParams.set("sub4", getRedirectParam("sub1"));
-  url.searchParams.set("sub5", getRedirectParam("sub11"));
-  return url.toString();
+function passesPlancompareUrlGate() {
+  if (getPlancompareParam("key") !== "X184GA") return false;
+  if (String(getPlancompareParam("mb")).trim() === "") return false;
+  return true;
+}
+
+function buildPlancompareRedirectUrl() {
+  var params = new URLSearchParams(window.location.search);
+  var key = getPlancompareParam("key");
+  var mb = getPlancompareParam("mb");
+  if (key && !params.get("key")) params.set("key", key);
+  if (mb && !params.get("mb")) params.set("mb", mb);
+  var q = params.toString();
+  return PLANCOMPARE_BASE + (q ? "?" + q : "");
 }
 
 function trackGTG(e) {
@@ -49,14 +66,23 @@ function trackGTG(e) {
     }
   } catch (err) {}
 
-  if (postCallRedirectTimerId != null) {
-    clearTimeout(postCallRedirectTimerId);
-    postCallRedirectTimerId = null;
+  if (
+    localStorage.getItem("gtg") === null &&
+    passesPlancompareUrlGate() &&
+    isMobileForPlancompareRedirect()
+  ) {
+    if (plancompareRedirectTimerId != null) {
+      clearTimeout(plancompareRedirectTimerId);
+      plancompareRedirectTimerId = null;
+    }
+    plancompareRedirectTimerId = setTimeout(function () {
+      plancompareRedirectTimerId = null;
+      if (localStorage.getItem("gtg") !== null) return;
+      if (!passesPlancompareUrlGate()) return;
+      if (!isMobileForPlancompareRedirect()) return;
+      window.location.href = buildPlancompareRedirectUrl();
+    }, PLANCOMPARE_REDIRECT_DELAY_MS);
   }
-  postCallRedirectTimerId = setTimeout(function () {
-    postCallRedirectTimerId = null;
-    window.location.href = buildPostCallRedirectUrl();
-  }, POST_CALL_REDIRECT_DELAY_MS);
 
   setTimeout(() => {
     window.location.href = phoneLink;
@@ -78,6 +104,12 @@ function trackGTG(e) {
       JSON.stringify(originalParams),
     );
     if (originalUrl.searchParams.has("key")) {
+      try {
+        sessionStorage.setItem(
+          "plancompare_key",
+          originalUrl.searchParams.get("key"),
+        );
+      } catch (err) {}
       originalUrl.searchParams.delete("key");
       window.history.replaceState({}, "", originalUrl.toString());
     }
